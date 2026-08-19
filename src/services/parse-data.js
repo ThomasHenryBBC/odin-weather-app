@@ -1,7 +1,8 @@
 export default function parseWeatherData(weatherData) {
-  const { description, currentConditions, days } = weatherData;
+  const { resolvedAddress, description, currentConditions, days } = weatherData;
 
   return {
+    resolvedAddress,
     description,
     current: {
       temperature: currentConditions.temp,
