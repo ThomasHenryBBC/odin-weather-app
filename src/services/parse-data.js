@@ -5,7 +5,8 @@ export default function parseWeatherData(weatherData) {
     resolvedAddress,
     description,
     current: {
-      temperature: currentConditions.temp,
+      temperatureF: currentConditions.temp,
+      temperatureC: convertToCelsius(currentConditions.temp),
       feelsLike: currentConditions.feelslike,
       humidity: currentConditions.humidity,
       windSpeed: currentConditions.windspeed,
@@ -14,9 +15,14 @@ export default function parseWeatherData(weatherData) {
     },
     dailyForecasts: days.slice(0, 7).map((day) => ({
       date: day.datetime,
-      temp: day.temp,
+      tempF: day.temp,
+      tempC: convertToCelsius(day.temp),
       icon: day.icon,
       uvIndex: day.uvindex,
     })),
   };
+}
+
+function convertToCelsius(fahrenheit) {
+  return ((fahrenheit - 32) * 5) / 9;
 }
