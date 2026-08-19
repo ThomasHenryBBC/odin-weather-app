@@ -8,3 +8,5 @@ const weatherData = await fetchWeather('Manchester');
 console.log('Weather Data:', weatherData);
 const parsedData = parseWeatherData(weatherData);
 console.log('Parsed Data:', parsedData);
+
+console.log('Description:', parsedData.description);
