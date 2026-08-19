@@ -1,7 +1,3 @@
-# New Project Setup
+# Odin Project: Weather App
 
-- Change repository name
-- Update package.json name
-- Update webpack publicPath
-- Run npm install
-- Start development server
+https://www.theodinproject.com/lessons/node-path-javascript-weather-app

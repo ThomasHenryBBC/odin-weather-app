@@ -6,6 +6,6 @@ export default merge(common, {
 
   output: {
     // Uncomment for GitHub Pages projects
-    // publicPath: '/repo-name/'
+    // publicPath: '/odin-weather-app/'
   },
 });
